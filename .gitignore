@@ -1,0 +1,22 @@
+.DS_Store
+__MACOSX/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+*.sra
+
+# Upstream BAM path lists
+**/female_bams.txt
+**/male_bams.txt

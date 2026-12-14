@@ -1,0 +1,5 @@
+Group,Genes
+LR only,3
+SVM only,3
+Both incorrect,68
+Both correct,209
