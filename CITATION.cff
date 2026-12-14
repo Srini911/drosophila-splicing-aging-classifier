@@ -6,6 +6,7 @@ authors:
   - family-names: Amla
     given-names: Srinivas
     affiliation: University of Massachusetts Boston
+    orcid: "https://orcid.org/0009-0004-4051-1451"
 version: 1.0.0
 repository-code: "https://github.com/Srini911/drosophila-splicing-aging-classifier"
 abstract: >
