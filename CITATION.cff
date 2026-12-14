@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: "Predicting Late-Life Sex-Associated Alternative Splicing from Early-Life Splicing Characteristics"
+type: software
+authors:
+  - family-names: Amla
+    given-names: Srinivas
+    affiliation: University of Massachusetts Boston
+version: 1.0.0
+repository-code: "https://github.com/Srini911/drosophila-splicing-aging-classifier"
+abstract: >
+  Gene-level classification of late-life sex-associated
+  alternative splicing in Drosophila melanogaster using
+  early-life splicing characteristics, Logistic Regression
+  and Linear Support Vector Machines.
+keywords:
+  - Bioinformatics
+  - Computational Biology
+  - Alternative Splicing
+  - Machine Learning
+  - RNA-seq
+  - Drosophila melanogaster
+  - Aging
+  - rMATS
+  - Transcriptomics
